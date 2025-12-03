@@ -1,0 +1,81 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# ============================================
+# Ambientes virtuais
+# ============================================
+venv/
+env/
+ENV/
+.venv
+
+# ============================================
+# Kite - Dados sensíveis e gerados
+# ============================================
+kite/csv/*.csv
+kite/certificates/*.pem
+kite/certificates/*.key
+kite/certificates/*.crt
+
+# ============================================
+# Auvo - Dados gerados
+# ============================================
+auvo/csv/*.csv
+admin_e_auvo.py/csv/*.csv
+admin_e_auvo.py/logs/
+
+# ============================================
+# Painel Admin - Dados exportados
+# ============================================
+painel_admin/*.csv
+painel_admin/*.xlsx
+
+# ============================================
+# Manuais e documentação não versionável
+# ============================================
+**/manuals/
+**/manuais/
+**/documentacao/
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/
+*.txt.log
+
+# ============================================
+# Credenciais e configurações locais
+# ============================================
+.env
+.env.local
+config.local.py
+secrets.py
+credentials.json
+
+# ============================================
+# IDEs e editores
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================
+# Arquivos temporários
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.backup
